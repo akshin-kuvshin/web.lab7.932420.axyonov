@@ -1,3 +1,5 @@
+# author: Danila "akshin_" Axyonov
+
 from flask import Flask
 from .db import init_db, close_db
 from pathlib import Path

@@ -1,3 +1,5 @@
+# author: Danila "akshin_" Axyonov
+
 from flask import current_app, Blueprint, send_from_directory, request, jsonify
 from http import HTTPStatus
 from . import db

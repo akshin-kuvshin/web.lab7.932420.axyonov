@@ -1,3 +1,5 @@
+# author: Danila "akshin_" Axyonov
+
 from flask import current_app, g
 import sqlite3
 from pathlib import Path

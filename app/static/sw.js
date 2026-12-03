@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 const CACHE_NAME = 'app-cache-v0';
 
 const URLS_TO_CACHE = [

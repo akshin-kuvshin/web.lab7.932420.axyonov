@@ -1,3 +1,5 @@
+// author: Danila "akshin_" Axyonov
+
 // criterias
 
 function saveSkills(skillsList) {
