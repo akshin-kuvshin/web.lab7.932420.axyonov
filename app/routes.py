@@ -1,9 +1,8 @@
 # author: Danila "akshin_" Axyonov
 
-from flask import current_app, Blueprint, send_from_directory, request, jsonify
+from flask import current_app, Blueprint, request, jsonify
 from http import HTTPStatus
 from . import db
-from pathlib import Path
 from datetime import datetime
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 from math import isfinite
